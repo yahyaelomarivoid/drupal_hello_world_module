@@ -1,0 +1,8 @@
+name: hello_world Module
+description: A custom module for handling hello_world functionality.
+type: module
+core_version_requirement: ^11 || ^10
+package: Custom
+dependencies:
+  - drupal:block
+  - drupal:workflows
