@@ -1,0 +1,10 @@
+remote_styles:
+  version: VERSION
+  css:
+    theme:
+      css/hello-world-remote.css: {}
+  js:
+    js/hello-world-remote.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

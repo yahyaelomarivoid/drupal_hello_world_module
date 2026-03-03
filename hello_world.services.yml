@@ -1,0 +1,4 @@
+services:
+  hello_world.api_client:
+    class: Drupal\hello_world\Service\HelloApiClient
+    arguments: ["@http_client", "@logger.factory"]

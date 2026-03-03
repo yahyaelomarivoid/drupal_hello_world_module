@@ -1,0 +1,6 @@
+hello_world.action_hello:
+  title: "Say Hello!"
+  route_name: hello_world.content
+  appears_on:
+    - system.admin_config_development
+  weight: 0

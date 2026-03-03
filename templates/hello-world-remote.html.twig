@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * Theme implementation for the Hello World remote data.
+ *
+ * Available variables:
+ * - data: The array of data retrieved from the remote API.
+ * - error: Any error message caught during the API request.
+ */
+#}
+{{ attach_library('hello_world/remote_styles') }}
+
+<div class="hello-world-remote-wrapper">
+  <h2>{{ 'Remote API Data'|t }}</h2>
+  
+  <button id="hello-world-toggle" class="hello-world-toggle-btn">{{ 'Toggle Styles'|t }}</button>
+  
+  {% if error %}
+    <div class="messages messages--error">
+      {{ error }}
+    </div>
+  {% elseif data %}
+    <ul>
+      <li><strong>{{ 'ID:'|t }}</strong> {{ data.id }}</li>
+      <li><strong>{{ 'Title:'|t }}</strong> {{ data.title }}</li>
+      <li><strong>{{ 'Completed:'|t }}</strong> {{ data.completed ? 'Yes'|t : 'No'|t }}</li>
+    </ul>
+  {% else %}
+    <p>{{ 'No data available right now.'|t }}</p>
+  {% endif %}
+</div>

@@ -1,0 +1,40 @@
+.hello-world-remote-wrapper {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 5px;
+  max-width: 600px;
+  margin: 20px 0;
+  transition: all 0.3s ease;
+}
+
+.hello-world-remote-wrapper h2 {
+  color: #333;
+  margin-top: 0;
+}
+
+/* The toggled state injected via Javascript */
+.hello-world-remote-wrapper.toggled-style {
+  background-color: #2c3e50;
+  border-color: #1a252f;
+  color: #ecf0f1;
+}
+
+.hello-world-remote-wrapper.toggled-style h2 {
+  color: #ecf0f1;
+}
+
+.hello-world-toggle-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.hello-world-toggle-btn:hover {
+  background-color: #2980b9;
+}

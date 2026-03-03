@@ -1,0 +1,4 @@
+hello_world.settings_tab:
+  title: "Settings"
+  route_name: hello_world.content
+  base_route: system.admin_config_development

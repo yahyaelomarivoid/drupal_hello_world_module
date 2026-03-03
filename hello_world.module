@@ -1,0 +1,21 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for hello_world module.
+ */
+
+/**
+ * Implements hook_theme().
+ */
+function hello_world_theme($existing, $type, $theme, $path) {
+  return [
+    'hello_world_remote' => [
+      'variables' => [
+        'data' => NULL,
+        'error' => NULL,
+      ],
+      'template' => 'hello-world-remote',
+    ],
+  ];
+}
